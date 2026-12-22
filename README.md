@@ -93,9 +93,12 @@ ________________________________________<br>
 •	Save: copy running-config startup-config<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
-•	show ip interface brief on CustomerRouter<br>
-•	show ip route<br>
-•	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
+<img width="1916" height="1077" alt="Screenshot 2026-12-22 182820" src="https://github.com/user-attachments/assets/8c54c149-63c3-420c-b056-3b600ea9b661" />
+<img width="1912" height="1078" alt="Screenshot 2026-12-22 183041" src="https://github.com/user-attachments/assets/15f1e669-d133-4898-8eb1-d8dfc4e88bf4" />
+<img width="1916" height="1077" alt="Screenshot 2026-12-22 183132" src="https://github.com/user-attachments/assets/eadd8506-27a0-4209-a6b3-b6975ea48edc" />
+
+
+
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
